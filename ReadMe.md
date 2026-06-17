@@ -100,7 +100,7 @@ Herhangi bir sayfa değişikliğinde sadece ilgili “page” dosyası güncelle
 
 🧠 Example Test Scenario (Feature)
 gherkin
-Kodu kopyala
+Copy the code
 @Smoke
 Scenario: User successfully applies for a loan
   When The user clicks on the "Request Loan" link
@@ -111,7 +111,7 @@ Scenario: User successfully applies for a loan
   Then The user confirms the message "Your credit transaction has been approved."
 🧾 Step Definition Example
 java
-Kodu kopyala
+Copy the code
 @Then("The user clicks the {string} button")
 public void theUserClicksTheButton(String buttonName) {
     requestLoanPage.clickApplyButton();
@@ -153,7 +153,7 @@ Log4j2 is used for structured logging.
 Example output:
 
 pgsql
-Kodu kopyala
+Copy the code
 INFO  Hooks - The driver has been created.
 INFO  US_607_RequestLoanSteps - Clicked Apply button.
 INFO  Hooks - Scenario Passed: User successfully applies for a loan
@@ -168,7 +168,7 @@ Tag	Purpose
 Use in CLI:
 
 bash
-Kodu kopyala
+Copy the code
 mvn test -Dcucumber.filter.tags="@Smoke or @Regression"
 🧠 Error Handling & Screenshots
 Automatically captures screenshots on failure
