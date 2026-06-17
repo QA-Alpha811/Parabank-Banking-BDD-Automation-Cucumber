@@ -8,7 +8,7 @@
 
 **End-to-End Web Automation Framework for the ParaBank Demo Banking Application**
 
-[🌐 ParaBank Demo Site](https://parabank.parasoft.com/parabank/index.htm) • [🐞 Report an Issue](https://github.com/bariscansiz/ParaBank/issues)
+[🌐 ParaBank Demo Site](https://parabank.parasoft.com/parabank/index.htm) 
 
 ---
 
@@ -17,7 +17,7 @@
 This is a complete **test automation framework** built for validating the functionality of the [ParaBank Demo Application](https://parabank.parasoft.com/parabank/index.htm).  
 Developed in **Java** using **Selenium WebDriver**, **Cucumber (BDD)**, and **TestNG**, the project implements a modular and reusable structure following the **Page Object Model (POM)** design pattern.
 
-🧩 *Amaç:* Web arayüzündeki işlemleri (Login, Registration, Transfer, Request Loan vb.) otomatik olarak test etmek, hataları hızlı tespit etmek ve testleri sürekli hale getirmektir.
+🧩 *Objective:*  To automatically test web interface operations (Login, Registration, Transfer, Request Loan, etc.), quickly identify errors, and make testing a continuous process.
 
 ---
 
@@ -121,12 +121,12 @@ public void theUserClicksTheButton(String buttonName) {
 
 🧩 Configuration File (configuration.properties)
 properties
-Kodu kopyala
+Copy the code
 browser=chrome
 url=https://parabank.parasoft.com/parabank/index.htm
-username=testUser
-password=Admin123
-💡 Tüm test ayarları tek dosyada toplanmıştır. Browser, URL veya kullanıcı bilgileri buradan kontrol edilir.
+username=
+password=
+💡 All test settings are compiled in a single file. Browser, URL, and user information can be checked from here.
 
 🚀 Running the Tests
 ▶️ From IntelliJ IDEA
@@ -136,7 +136,7 @@ Right-click → Run
 
 💻 From Command Line
 bash
-Kodu kopyala
+Copy the code
 mvn clean test -Dcucumber.options="--tags @Smoke"
 🧠 You can use @Smoke, @Regression, or @Accounts to control which tests run.
 
